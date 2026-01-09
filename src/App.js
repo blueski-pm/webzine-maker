@@ -258,7 +258,7 @@ const initialCoverData = {
     vol: "VOL. 01",
     logoText: "WEBZINE LOGO",
     headerTag: "Monthly Insight Report",
-    title: "병원경영\n인문경영\n통찰",
+    title: "병원경영\n인문경영\n통찰연구",
     subtitle: "Management & Humanities Insight",
     bgImage: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1964&auto=format&fit=crop",
     topics: [
